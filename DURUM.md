@@ -2,6 +2,17 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 29.11.2026
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **204** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 6 · Duyuru 12 · Erasmus+ 17 · Ufuk Avrupa 130 · İSTKA 1 · UIDB 21
+- Yeni çağrılar: 
+  - **Ufuk Avrupa** — [Cross KIC EIT Innovation & Business Creation Business Plan 2026](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17563) (son tarih: 2027-01-18 19:00)
+  - **Ufuk Avrupa** — [Development of innovative antimicrobials against pathogens resistant to antimicrobials](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-08) (son tarih: 2027-02-17)
+  - **Ufuk Avrupa** — [Development of cell-free protein synthesis platforms for discovery and/or production of biologicals](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-IND-01) (son tarih: 2027-02-17)
+- Son tarihi değişenler: yok
+- Uyarılar: yok
+
 ## 28.11.2026
 
 - Son çalışma: **15:58** (İstanbul) · o gün 2 çalışma

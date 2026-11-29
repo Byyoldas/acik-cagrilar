@@ -871,5 +871,28 @@
   },
   "kontrol": 0,
   "hatalar": []
+ },
+ "2026-11-29": {
+  "yeni": [
+   "**Ufuk Avrupa** — [Cross KIC EIT Innovation & Business Creation Business Plan 2026](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17563) (son tarih: 2027-01-18 19:00)",
+   "**Ufuk Avrupa** — [Development of innovative antimicrobials against pathogens resistant to antimicrobials](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-08) (son tarih: 2027-02-17)",
+   "**Ufuk Avrupa** — [Development of cell-free protein synthesis platforms for discovery and/or production of biologicals](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-IND-01) (son tarih: 2027-02-17)"
+  ],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 204,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 5,
+   "bt": 6,
+   "duyuru": 12,
+   "erasmus": 17,
+   "eu": 130,
+   "istka": 1,
+   "uidb": 21
+  },
+  "kontrol": 0,
+  "hatalar": []
  }
 }
