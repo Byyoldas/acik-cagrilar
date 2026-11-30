@@ -4,8 +4,8 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 30.11.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **206** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 6 · Duyuru 12 · Erasmus+ 17 · Ufuk Avrupa 132 · İSTKA 1 · UIDB 21
+- Son çalışma: **18:26** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **206** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 6 · Duyuru 12 · Erasmus+ 17 · Ufuk Avrupa 130 · İSTKA 1 · UIDB 23
 - Yeni çağrılar: 
   - **Ufuk Avrupa** — [Systemic approaches to accelerate transformative change for biodiversity](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-03) (son tarih: 2027-01-14)
   - **Ufuk Avrupa** — [Cost-effective biodiversity monitoring for EU policies](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-05) (son tarih: 2027-01-14)
@@ -13,6 +13,12 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
   - **Ufuk Avrupa** — [Large-Scale piloting of next-generation AI-driven digital platforms for a more affordable, secure and sustainable European energy system (IA) - Apply AI](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-12) (son tarih: 2027-02-16)
   - **Ufuk Avrupa** — [EU Frontier AI Initiative: Advanced Scaling Frameworks for High-Performance AI Models (RIA) - Apply AI](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-13) (son tarih: 2027-02-16)
   - **Ufuk Avrupa** — [Development of novel small molecule antiviral therapeutics for pathogens with epidemic potential](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-05) (son tarih: 2027-02-17)
+  - **UIDB** — [DUT Ortaklığı 2026 Yılı Çağrısı 1. Aşama](https://ufukavrupa.org.tr/sites/default/files/users/user20728/DUT%202026_%C4%B0ki%20a%C5%9Famal%C4%B1_S%C3%BCre%C3%A7%20Dok%C3%BCman%C4%B1.pdf) (son tarih: 2026-11-30 23:59)
+  - **UIDB** — [ERA4Health ORTAKLIĞI JTC8 PREVENT-OO 2026 YILI ÇAĞRISI (2. AŞAMA)](https://tubitak.gov.tr/sites/default/files/2025-12/Iki_asamali_Surec_Dokumani_JTC-Ulusal_Kurallar_Dokumani.pdf) (son tarih: 2026-11-30 23:59)
+  - **Ufuk Avrupa** — [Cross KIC EIT Innovation & Business Creation Business Plan 2026](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17563) (son tarih: 2027-01-18 19:00)
+  - **Ufuk Avrupa** — [Development of innovative antimicrobials against pathogens resistant to antimicrobials](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-08) (son tarih: 2027-02-17)
+  - **Ufuk Avrupa** — [Development of cell-free protein synthesis platforms for discovery and/or production of biologicals](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-IND-01) (son tarih: 2027-02-17)
+  - **Ufuk Avrupa** — [International cooperation in AI (IA)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-06) (son tarih: 2027-03-18)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 
