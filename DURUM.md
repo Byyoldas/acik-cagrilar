@@ -2,6 +2,22 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 01.12.2026
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **190** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 6 · Duyuru 12 · Erasmus+ 17 · Ufuk Avrupa 119 · İSTKA 1 · UIDB 18
+- Yeni çağrılar: 
+  - **Ufuk Avrupa** — [Systemic approaches to accelerate transformative change for biodiversity](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-03) (son tarih: 2027-01-14)
+  - **Ufuk Avrupa** — [Cost-effective biodiversity monitoring for EU policies](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-05) (son tarih: 2027-01-14)
+  - **Ufuk Avrupa** — [Better understanding, anticipating and addressing the biodiversity benefits and impacts of the clean and digital industries](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-02) (son tarih: 2027-01-14)
+  - **Ufuk Avrupa** — [EU Frontier AI Initiative: Advanced Scaling Frameworks for High-Performance AI Models (RIA) - Apply AI](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-13) (son tarih: 2027-02-16)
+  - **Ufuk Avrupa** — [Large-Scale piloting of next-generation AI-driven digital platforms for a more affordable, secure and sustainable European energy system (IA) - Apply AI](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-12) (son tarih: 2027-02-16)
+  - **Ufuk Avrupa** — [Development of novel small molecule antiviral therapeutics for pathogens with epidemic potential](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-05) (son tarih: 2027-02-17)
+  - **Ufuk Avrupa** — [Skills for innovative SMEs](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-05-01) (son tarih: 2027-03-03)
+  - **Ufuk Avrupa** — [Design Ecosystem and Enabling Quantum Design Tools Innovation](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA) (son tarih: 2027-03-31)
+- Son tarihi değişenler: yok
+- Uyarılar: yok
+
 ## 30.11.2026
 
 - Son çalışma: **18:26** (İstanbul) · o gün 2 çalışma
