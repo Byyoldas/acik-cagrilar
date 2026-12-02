@@ -4,8 +4,8 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 02.12.2026
 
-- Son çalışma: **01:37** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **193** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 6 · Duyuru 11 · Erasmus+ 17 · Ufuk Avrupa 122 · İSTKA 1 · UIDB 19
+- Son çalışma: **07:17** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **184** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 6 · Duyuru 11 · Erasmus+ 22 · Ufuk Avrupa 108 · İSTKA 1 · UIDB 19
 - Yeni çağrılar: 
   - **UIDB** — [Be Ready Now Çağrısı JTC2026 (2. Aşama)](https://tubitak.gov.tr/sites/default/files/2026-01/be_ready_now_ulusal_basvuru_kurallari_JTC2026.pdf) (son tarih: 2026-12-11 23:59)
   - **Ufuk Avrupa** — [Assessing direct and indirect drivers of biodiversity decline of invertebrates](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-01) (son tarih: 2027-01-14)
@@ -28,6 +28,12 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
   - **Ufuk Avrupa** — [Development of cell-free protein synthesis platforms for discovery and/or production of biologicals](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-IND-01) (son tarih: 2027-02-17)
   - **Ufuk Avrupa** — [Quantum Chips: Enabling Technologies](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA) (son tarih: 2027-03-31)
   - **Ufuk Avrupa** — [EIC STEP Defence](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-DEFENCE-01) (son tarih: 2027-06-01)
+  - **Erasmus+** — [Capacity Building in the field of Youth in Sub-Saharan Africa](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-SSA) (son tarih: 2027-03-02)
+  - **Erasmus+** — [Capacity Building in the field of Youth in South Mediterranean Countries](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-SMC) (son tarih: 2027-03-02)
+  - **Erasmus+** — [Capacity Building in the field of Youth in Neighborhood East](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-NE) (son tarih: 2027-03-02)
+  - **Erasmus+** — [Capacity Building in the field of Youth in Western Balkans](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-WB) (son tarih: 2027-03-02)
+  - **Erasmus+** — [European Youth Together 2027](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-YOUTH-TOG) (son tarih: 2027-03-02)
+  - **Ufuk Avrupa** — [Development of the Artificial Intelligence Factories software stack](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-AIFSW-15) (son tarih: 2027-04-06)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 
