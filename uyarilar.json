@@ -1,15 +1,15 @@
 {
- "zaman": "2026-12-03T07:17+03:00",
+ "zaman": "2026-12-03T23:03+03:00",
  "hatalar": [],
  "kontrol_gerekli": [],
  "kaynak_sayilari": {
   "ardeb": 12,
   "bideb": 5,
-  "bt": 6,
+  "bt": 7,
   "duyuru": 11,
   "erasmus": 35,
-  "eu": 132,
+  "eu": 131,
   "istka": 1,
-  "uidb": 21
+  "uidb": 22
  }
 }

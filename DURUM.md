@@ -4,8 +4,8 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 03.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 2 çalışma
-- Açık çağrı: **223** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 6 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 132 · İSTKA 1 · UIDB 21
+- Son çalışma: **23:03** (İstanbul) · o gün 3 çalışma
+- Açık çağrı: **224** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 131 · İSTKA 1 · UIDB 22
 - Yeni çağrılar: 
   - **UIDB** — [BIODIVERSA+ 2026 YILI BIODIVFUTURE 1. AŞAMA ÇAĞRISI](https://tubitak.gov.tr/sites/default/files/2026-10/biodiversa_2026_ulusal_basvuru_kurallari.pdf) (son tarih: 2026-12-03 23:59)
   - **UIDB** — [SBEP ORTAKLIĞI 2026 YILI ÇAĞRISI 1. AŞAMA](https://tubitak.gov.tr/sites/default/files/2026-10/SBEP_2026_Cagrisi_Ulusal_Basvuru_Kurallari.pdf) (son tarih: 2026-12-03 23:59)
@@ -47,6 +47,8 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
   - **Ufuk Avrupa** — [Advancements in Direct Air Capture](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30) (son tarih: 2027-03-31)
   - **Ufuk Avrupa** — [Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-06) (son tarih: 2027-03-31)
   - **Ufuk Avrupa** — [Support to the SET Plan stakeholders’ groups in geothermal energy](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-33) (son tarih: 2027-03-31)
+  - **UIDB** — [LEAP-SE 2026 Ortak Çağrısı - 2. Aşama](https://ufukavrupa.org.tr/tr/haberler/leap-se-2026-ortak-cagrisi-acildi) (son tarih: 2027-01-11 23:59)
+  - **Bilim ve Toplum** — [5. ÖZEL GEREKSİNİMLİ BİREYLERE YÖNELİK KAPSAYICI TOPLUM UYGULAMALARI](https://www.tubitak.gov.tr/tr/destekler/bilim-ve-toplum/ulusal-destek-programlari/icerik-4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari) (son tarih: 2027-01-15 17:30)
 - Son tarihi değişenler: 
   - **Ufuk Avrupa** — [European partnership: Forests and Forestry for a Sustainable Future](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15661): 2026-12-02 13:00 → 2027-06-02 12:00
 - Uyarılar: yok
