@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
 <title>Açık Çağrılar</title>
 <script>
 /* Tema: kayıtlı tercih yoksa AÇIK tema (sistem tercihi izlenmez). */
@@ -15,18 +17,18 @@
 <style>
   :root {
     color-scheme: light;
-    --bg: #f6f7f9; --card: #ffffff; --text: #1b2430; --muted: #5f6b7a; --line: #e3e7ed;
-    --accent: #00338D; --accent-soft: #e6ebf5; --on-accent: #ffffff; --brand2: #A30050;
+    --bg: #ffffff; --card: #ffffff; --text: #333333; --muted: #69727d; --line: #e2e5ea;
+    --accent: #605be5; --accent-soft: #eceafc; --on-accent: #ffffff; --brand2: #A30050;
     --urgent-bg: #f8e4ed; --urgent-fg: #A30050;
     --soon-bg: #fff3dc; --soon-fg: #8a5a00;
     --ok-bg: #e8f3ec; --ok-fg: #1d6b3a;
-    --cont-bg: #e9eef6; --cont-fg: #33507a;
-    --shadow: 0 1px 2px rgba(20,30,50,.05);
+    --cont-bg: #eceafc; --cont-fg: #4a45c4;
+    --shadow: none;
   }
   :root[data-theme="dark"] {
     color-scheme: dark;
     --bg: #12161c; --card: #1a2029; --text: #e8ecf1; --muted: #9aa6b5; --line: #2a3340;
-    --accent: #8fb0f0; --accent-soft: #1b2740; --on-accent: #0b1a3d; --brand2: #ff8cbc;
+    --accent: #a5a1f5; --accent-soft: #25234a; --on-accent: #17153d; --brand2: #ff8cbc;
     --urgent-bg: #3d1a2b; --urgent-fg: #ff8cbc;
     --soon-bg: #3b2f14; --soon-fg: #f5c46a;
     --ok-bg: #173223; --ok-fg: #7fd3a0;
@@ -35,8 +37,9 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text);
-    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 32px 16px 56px; }
+    font: 16px/1.5 -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; }
+  h1, h2 { font-family: Poppins, -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: none; margin: 0; padding: 0 16px 40px; }
   h1 { margin: 0 0 4px; font-size: 1.9rem; letter-spacing: -.01em; }
   .lead { margin: 0 0 20px; color: var(--muted); }
   .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
@@ -55,7 +58,7 @@
   .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit;
     font-size: .88rem; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
   .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-  .subchips { margin: 8px 0 0 12px; padding-left: 12px; border-left: 3px solid var(--brand2); }
+  .subchips { margin: 8px 0 0 12px; padding-left: 12px; border-left: 3px solid var(--accent); }
   .subchips:empty { display: none; }
   .dl { margin-left: auto; font: inherit; font-size: .88rem; padding: 7px 12px; border-radius: 10px;
     border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; }
@@ -109,8 +112,8 @@
   .vflag.celiski { background: var(--urgent-bg); color: var(--urgent-fg); }
   @media (max-width: 640px) { .dgrid { grid-template-columns: 1fr; } }
   .tag.new { background: var(--brand2); color: var(--on-accent); }
-  h1 { color: var(--accent); }
-  h2 { border-left: 4px solid var(--brand2); padding-left: 10px; }
+  h1 { color: var(--text); font-weight: 600; }
+  h2 { border-left: 4px solid var(--accent); padding-left: 10px; }
   .newbox { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
     box-shadow: var(--shadow); }
   .newrow { display: grid; grid-template-columns: 92px 1fr auto; gap: 4px 16px; align-items: center;
