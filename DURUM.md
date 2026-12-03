@@ -4,7 +4,7 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 03.12.2026
 
-- Son çalışma: **06:48** (İstanbul) · o gün 1 çalışma
+- Son çalışma: **07:17** (İstanbul) · o gün 2 çalışma
 - Açık çağrı: **223** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 6 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 132 · İSTKA 1 · UIDB 21
 - Yeni çağrılar: 
   - **UIDB** — [BIODIVERSA+ 2026 YILI BIODIVFUTURE 1. AŞAMA ÇAĞRISI](https://tubitak.gov.tr/sites/default/files/2026-10/biodiversa_2026_ulusal_basvuru_kurallari.pdf) (son tarih: 2026-12-03 23:59)
