@@ -1065,5 +1065,24 @@
   },
   "kontrol": 0,
   "hatalar": []
+ },
+ "2026-12-04": {
+  "yeni": [],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 222,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 5,
+   "bt": 7,
+   "duyuru": 11,
+   "erasmus": 35,
+   "eu": 131,
+   "istka": 1,
+   "uidb": 20
+  },
+  "kontrol": 0,
+  "hatalar": []
  }
 }
