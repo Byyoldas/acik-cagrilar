@@ -4,9 +4,10 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 04.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **222** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 131 · İSTKA 1 · UIDB 20
-- Yeni çağrılar: yok
+- Son çalışma: **08:12** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **223** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 131 · İSTKA 1 · UIDB 21
+- Yeni çağrılar: 
+  - **UIDB** — [Brainhealth JTC2026 Çağrı 1: Neurological Mental and Sensory Disorders (2. Aşama)](https://tubitak.gov.tr/sites/default/files/2026-01/ep_brainhealth_ulusal_basvuru_kurallari_2026.pdf) (son tarih: 2026-12-18 23:59)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 

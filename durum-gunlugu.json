@@ -1067,11 +1067,13 @@
   "hatalar": []
  },
  "2026-12-04": {
-  "yeni": [],
+  "yeni": [
+   "**UIDB** — [Brainhealth JTC2026 Çağrı 1: Neurological Mental and Sensory Disorders (2. Aşama)](https://tubitak.gov.tr/sites/default/files/2026-01/ep_brainhealth_ulusal_basvuru_kurallari_2026.pdf) (son tarih: 2026-12-18 23:59)"
+  ],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
-  "toplam": 222,
+  "calisma": 2,
+  "saat": "08:12",
+  "toplam": 223,
   "kaynaklar": {
    "ardeb": 12,
    "bideb": 5,
@@ -1080,7 +1082,7 @@
    "erasmus": 35,
    "eu": 131,
    "istka": 1,
-   "uidb": 20
+   "uidb": 21
   },
   "kontrol": 0,
   "hatalar": []
