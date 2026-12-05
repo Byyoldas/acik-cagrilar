@@ -1086,5 +1086,26 @@
   },
   "kontrol": 0,
   "hatalar": []
+ },
+ "2026-12-05": {
+  "yeni": [
+   "**UIDB** — [Brainhealth JTC2026 Çağrı 2: Neurodegenerative Disorders (2. Aşama)](https://tubitak.gov.tr/sites/default/files/2026-01/ep_brainhealth_ulusal_basvuru_kurallari_2026.pdf) (son tarih: 2026-12-18 23:59)",
+   "**UIDB** — [SBEP ORTAKLIĞI 2025 YILI ÇAĞRISI 2. AŞAMA](https://ufukavrupa.org.tr/tr/node/5797) (son tarih: 2027-01-04 23:59)"
+  ],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 224,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 5,
+   "bt": 7,
+   "duyuru": 11,
+   "erasmus": 35,
+   "eu": 131,
+   "uidb": 23
+  },
+  "kontrol": 0,
+  "hatalar": []
  }
 }
