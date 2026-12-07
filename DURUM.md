@@ -4,9 +4,12 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 07.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **224** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 131 · UIDB 23
-- Yeni çağrılar: yok
+- Son çalışma: **18:19** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **227** — ARDEB 12 · BİDEB 8 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 131 · UIDB 23
+- Yeni çağrılar: 
+  - **BİDEB** — [2209-B Üniversite Öğrencileri Sanayiye Yönelik Araştırma Projeleri Destekleme Programı 2026/1](http://www.tubitak.gov.tr/bideb/2241a) (son tarih: 2026-12-07)
+  - **BİDEB** — [2209-A Üniversite Öğrencileri Araştırma Projeleri Destekleme Programı 2026/1](http://www.tubitak.gov.tr/bideb/2209a) (son tarih: 2026-12-07)
+  - **BİDEB** — [2247-C Stajyer Araştırmacı Burs Programı (STAR) - Proje Yürütücüsü Değerlendirme Girişi 2026/2](https://www.tubitak.gov.tr/tr/burslar/lisans/burs-programlari/icerik-2247-c-stajyer-arastirmaci-burs-programi-star) (son tarih: 2026-12-21)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 

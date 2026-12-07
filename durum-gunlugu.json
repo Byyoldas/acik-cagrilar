@@ -1127,14 +1127,18 @@
   "hatalar": []
  },
  "2026-12-07": {
-  "yeni": [],
+  "yeni": [
+   "**BİDEB** — [2209-B Üniversite Öğrencileri Sanayiye Yönelik Araştırma Projeleri Destekleme Programı 2026/1](http://www.tubitak.gov.tr/bideb/2241a) (son tarih: 2026-12-07)",
+   "**BİDEB** — [2209-A Üniversite Öğrencileri Araştırma Projeleri Destekleme Programı 2026/1](http://www.tubitak.gov.tr/bideb/2209a) (son tarih: 2026-12-07)",
+   "**BİDEB** — [2247-C Stajyer Araştırmacı Burs Programı (STAR) - Proje Yürütücüsü Değerlendirme Girişi 2026/2](https://www.tubitak.gov.tr/tr/burslar/lisans/burs-programlari/icerik-2247-c-stajyer-arastirmaci-burs-programi-star) (son tarih: 2026-12-21)"
+  ],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
-  "toplam": 224,
+  "calisma": 2,
+  "saat": "18:19",
+  "toplam": 227,
   "kaynaklar": {
    "ardeb": 12,
-   "bideb": 5,
+   "bideb": 8,
    "bt": 7,
    "duyuru": 11,
    "erasmus": 35,
