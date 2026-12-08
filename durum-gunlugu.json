@@ -1147,5 +1147,29 @@
   },
   "kontrol": 0,
   "hatalar": []
+ },
+ "2026-12-08": {
+  "yeni": [
+   "**Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)",
+   "**Ufuk Avrupa** — [Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-05) (son tarih: 2027-03-11)",
+   "**Ufuk Avrupa** — [Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01) (son tarih: 2027-03-11)",
+   "**Ufuk Avrupa** — [Pillar II: Talent ecosystems for attractive early research careers](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-02) (son tarih: 2027-03-11)",
+   "**Ufuk Avrupa** — [Pillar III: Promoting public engagement in R&I and scientific literacy](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04) (son tarih: 2027-03-11)"
+  ],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 230,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 6,
+   "bt": 7,
+   "duyuru": 11,
+   "erasmus": 35,
+   "eu": 136,
+   "uidb": 23
+  },
+  "kontrol": 0,
+  "hatalar": []
  }
 }

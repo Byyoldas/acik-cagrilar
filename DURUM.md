@@ -2,6 +2,19 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 08.12.2026
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **230** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 136 · UIDB 23
+- Yeni çağrılar: 
+  - **Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)
+  - **Ufuk Avrupa** — [Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-05) (son tarih: 2027-03-11)
+  - **Ufuk Avrupa** — [Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01) (son tarih: 2027-03-11)
+  - **Ufuk Avrupa** — [Pillar II: Talent ecosystems for attractive early research careers](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-02) (son tarih: 2027-03-11)
+  - **Ufuk Avrupa** — [Pillar III: Promoting public engagement in R&I and scientific literacy](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04) (son tarih: 2027-03-11)
+- Son tarihi değişenler: yok
+- Uyarılar: yok
+
 ## 07.12.2026
 
 - Son çalışma: **18:19** (İstanbul) · o gün 2 çalışma

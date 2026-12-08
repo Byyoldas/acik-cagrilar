@@ -1,14 +1,14 @@
 {
- "zaman": "2026-12-07T18:19+03:00",
+ "zaman": "2026-12-08T07:17+03:00",
  "hatalar": [],
  "kontrol_gerekli": [],
  "kaynak_sayilari": {
   "ardeb": 12,
-  "bideb": 8,
+  "bideb": 6,
   "bt": 7,
   "duyuru": 11,
   "erasmus": 35,
-  "eu": 131,
+  "eu": 136,
   "uidb": 23
  }
 }
