@@ -4,14 +4,17 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 08.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **230** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 136 · UIDB 23
+- Son çalışma: **18:29** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **233** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 35 · Ufuk Avrupa 136 · UIDB 26
 - Yeni çağrılar: 
   - **Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)
   - **Ufuk Avrupa** — [Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-05) (son tarih: 2027-03-11)
   - **Ufuk Avrupa** — [Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-01) (son tarih: 2027-03-11)
   - **Ufuk Avrupa** — [Pillar II: Talent ecosystems for attractive early research careers](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-02) (son tarih: 2027-03-11)
   - **Ufuk Avrupa** — [Pillar III: Promoting public engagement in R&I and scientific literacy](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-04) (son tarih: 2027-03-11)
+  - **UIDB** — [Marlen 2026 Yılı Tek Aşamalı Çağrısı](https://ufukavrupa.org.tr/sites/default/files/2026-04/MaRLEN_2026_Cagrisi_Tek%20a%C5%9Famal%C4%B1_S%C3%BCre%C3%A7%20Dok%C3%BCman%C4%B1.pdf) (son tarih: 2026-12-14 23:59)
+  - **UIDB** — [BIODIVERSA+ 2025 YILI ÇAĞRISI (2. AŞAMA)](https://tubitak.gov.tr/sites/default/files/2025-10/biodiversa_2025_ulusal_basvuru_kurallari.pdf) (son tarih: 2027-01-08 17:30)
+  - **UIDB** — ERDERA Ortaklığı 2027 Çağrısı 1. Aşama (son tarih: 2027-02-08 23:59)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 
