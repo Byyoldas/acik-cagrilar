@@ -44,7 +44,8 @@
   .subchips:empty { display: none; }
   .dl { margin-left: auto; font: inherit; font-size: .88rem; padding: 7px 12px; border-radius: 10px;
     border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; }
-  .dl:hover, .chip:hover { border-color: var(--accent); }
+  .dl:hover:not(:disabled), .chip:hover { border-color: var(--accent); }
+  .dl:disabled { opacity: .5; cursor: not-allowed; }
   .stats { color: var(--muted); font-size: .9rem; margin: 10px 0 0; }
 
   h2 { font-size: 1.2rem; margin: 32px 0 4px; display: flex; align-items: baseline; gap: 8px; }
@@ -137,7 +138,7 @@
 
   <div class="controls">
     <input class="search" id="q" type="search" placeholder="Çağrı, program veya kod ara…" aria-label="Ara">
-    <button class="dl" id="dl" type="button">Excel için indir (CSV)</button>
+    <button class="dl" id="dl" type="button" disabled aria-disabled="true">Excel için indir (CSV)</button>
   </div>
   <div class="chips" id="chips" role="group" aria-label="Kaynak filtresi"></div>
   <div class="chips subchips" id="subchips" role="group" aria-label="Ufuk Avrupa çağrı türü"></div>
