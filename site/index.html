@@ -6,14 +6,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
 <title>Açık Çağrılar</title>
-<script>
-/* Tema: kayıtlı tercih yoksa AÇIK tema (sistem tercihi izlenmez). */
-(function () {
-  var th = "light";
-  try { th = localStorage.getItem("ac-theme") === "dark" ? "dark" : "light"; } catch (e) {}
-  document.documentElement.setAttribute("data-theme", th);
-})();
-</script>
 <style>
   :root {
     color-scheme: light;
@@ -23,16 +15,6 @@
     --soon-bg: #fff3dc; --soon-fg: #8a5a00;
     --ok-bg: #e8f3ec; --ok-fg: #1d6b3a;
     --cont-bg: #eceafc; --cont-fg: #4a45c4;
-    --shadow: none;
-  }
-  :root[data-theme="dark"] {
-    color-scheme: dark;
-    --bg: #12161c; --card: #1a2029; --text: #e8ecf1; --muted: #9aa6b5; --line: #2a3340;
-    --accent: #a5a1f5; --accent-soft: #25234a; --on-accent: #17153d; --brand2: #ff8cbc;
-    --urgent-bg: #3d1a2b; --urgent-fg: #ff8cbc;
-    --soon-bg: #3b2f14; --soon-fg: #f5c46a;
-    --ok-bg: #173223; --ok-fg: #7fd3a0;
-    --cont-bg: #1f2a3a; --cont-fg: #9db8e0;
     --shadow: none;
   }
   * { box-sizing: border-box; }
@@ -148,10 +130,6 @@
       <div class="seg" id="langseg" role="group" aria-label="Dil / Language">
         <button type="button" data-lang="tr" aria-pressed="true">TR</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      </div>
-      <div class="seg" id="themeseg" role="group" aria-label="Tema / Theme">
-        <button type="button" data-theme-btn="light" aria-pressed="true" id="thl">☀ Açık</button>
-        <button type="button" data-theme-btn="dark" aria-pressed="false" id="thd">☾ Koyu</button>
       </div>
     </div>
   </div>
@@ -553,7 +531,6 @@ const I18N = {
     lead: "TÜBİTAK başvuru sistemlerinde şu anda açık olan çağrı ve programlar.",
     ph: "Çağrı, program veya kod ara…", aria_q: "Ara", dl: "Excel için indir (CSV)",
     aria_chips: "Kaynak filtresi", aria_sub: "Ufuk Avrupa çağrı türü",
-    th_light: "☀ Açık", th_dark: "☾ Koyu",
     all: "Tümü", direct: "Doğrudan çağrılar", cascade: "Kademeli çağrılar",
     h_new: "Yeni açılan çağrılar", new_n: "son {d} günde açılan/duyurulan {n} çağrı",
     new_sub: "Son günlerde açılan ya da duyurulan çağrılar (Ufuk Avrupa çağrıları hariç, onlar kendi filtresinde). Aynı çağrılar aşağıda bitiş tarihine göre de sıralanır.",
@@ -584,7 +561,6 @@ const I18N = {
     lead: "Calls and programmes currently open on the TÜBİTAK application systems and partner portals.",
     ph: "Search call, programme or code…", aria_q: "Search", dl: "Download for Excel (CSV)",
     aria_chips: "Source filter", aria_sub: "Horizon Europe call type",
-    th_light: "☀ Light", th_dark: "☾ Dark",
     all: "All", direct: "Direct calls", cascade: "Cascade calls",
     h_new: "Newly opened calls", new_n: "{n} calls opened/announced in the last {d} days",
     new_sub: "Calls opened or announced recently (Horizon Europe calls excluded; they have their own filter). The same calls are also listed below by deadline.",
@@ -663,24 +639,13 @@ function applyLang() {
   document.getElementById("dl").textContent = t("dl");
   document.getElementById("chips").setAttribute("aria-label", t("aria_chips"));
   document.getElementById("subchips").setAttribute("aria-label", t("aria_sub"));
-  document.getElementById("thl").textContent = t("th_light");
-  document.getElementById("thd").textContent = t("th_dark");
   document.querySelectorAll("#langseg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === LANG)));
-}
-function applyTheme(th) {
-  document.documentElement.setAttribute("data-theme", th);
-  document.querySelectorAll("#themeseg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.themeBtn === th)));
 }
 function fullRender() { applyLang(); renderChips(); renderSubChips(); render(); renderFoot(); }
 document.getElementById("langseg").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   LANG = b.dataset.lang; try { localStorage.setItem("ac-lang", LANG); } catch (x) {}
   fullRender();
-});
-document.getElementById("themeseg").addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  try { localStorage.setItem("ac-theme", b.dataset.themeBtn); } catch (x) {}
-  applyTheme(b.dataset.themeBtn);
 });
 
 /* ---------------- Mantık ---------------- */
@@ -909,7 +874,6 @@ function renderFoot() {
   esc(t("f_src")) +
   SRC_ORDER.map(k => '<a href="' + url(SOURCES[k].base) + '" target="_blank" rel="noopener">' + esc(SOURCES[k].label) + "</a>").join(", ") + ".";
 }
-applyTheme(document.documentElement.getAttribute("data-theme") || "light");
 fullRender();
 
 /* Canlı veri: günlük betiğin ürettiği cagrilar.json aynı klasörde varsa onu kullanır;
