@@ -1174,5 +1174,26 @@
   },
   "kontrol": 0,
   "hatalar": []
+ },
+ "2026-12-09": {
+  "yeni": [
+   "**Erasmus+** — [Erasmus + Teacher Academies](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA) (son tarih: 2027-02-23)",
+   "**Ufuk Avrupa** — [MSCA COFUND 2027](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01) (son tarih: 2027-04-06)"
+  ],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 234,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 6,
+   "bt": 7,
+   "duyuru": 11,
+   "erasmus": 36,
+   "eu": 137,
+   "uidb": 25
+  },
+  "kontrol": 0,
+  "hatalar": []
  }
 }

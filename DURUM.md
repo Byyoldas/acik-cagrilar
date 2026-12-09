@@ -2,6 +2,16 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 09.12.2026
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **234** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 36 · Ufuk Avrupa 137 · UIDB 25
+- Yeni çağrılar: 
+  - **Erasmus+** — [Erasmus + Teacher Academies](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA) (son tarih: 2027-02-23)
+  - **Ufuk Avrupa** — [MSCA COFUND 2027](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01) (son tarih: 2027-04-06)
+- Son tarihi değişenler: yok
+- Uyarılar: yok
+
 ## 08.12.2026
 
 - Son çalışma: **18:29** (İstanbul) · o gün 2 çalışma
