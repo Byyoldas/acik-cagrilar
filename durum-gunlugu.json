@@ -1199,16 +1199,16 @@
  "2026-12-10": {
   "yeni": [],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
-  "toplam": 234,
+  "calisma": 2,
+  "saat": "22:41",
+  "toplam": 233,
   "kaynaklar": {
    "ardeb": 12,
    "bideb": 6,
    "bt": 7,
    "duyuru": 11,
    "erasmus": 36,
-   "eu": 137,
+   "eu": 136,
    "uidb": 25
   },
   "kontrol": 0,
