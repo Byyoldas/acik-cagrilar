@@ -4,9 +4,10 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 11.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Son çalışma: **23:51** (İstanbul) · o gün 2 çalışma
 - Açık çağrı: **233** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 36 · Ufuk Avrupa 136 · UIDB 25
-- Yeni çağrılar: yok
+- Yeni çağrılar: 
+  - **Ufuk Avrupa** — [MSCA Choose Europe for Science 2027](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-02-01) (son tarih: 2027-04-06)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 
