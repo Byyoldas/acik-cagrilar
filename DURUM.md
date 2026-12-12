@@ -4,7 +4,7 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 12.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Son çalışma: **22:38** (İstanbul) · o gün 2 çalışma
 - Açık çağrı: **231** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 36 · Ufuk Avrupa 136 · UIDB 23
 - Yeni çağrılar: yok
 - Son tarihi değişenler: yok
