@@ -1,14 +1,12 @@
 {
- "zaman": "2026-12-14T07:17+03:00",
- "hatalar": [
-  "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
- ],
+ "zaman": "2026-12-14T12:00+03:00",
+ "hatalar": [],
  "kontrol_gerekli": [],
  "kaynak_sayilari": {
   "ardeb": 12,
   "bideb": 6,
   "bt": 7,
-  "duyuru": 11,
+  "duyuru": 12,
   "erasmus": 36,
   "eu": 136,
   "uidb": 23

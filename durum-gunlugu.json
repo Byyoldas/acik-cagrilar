@@ -1271,23 +1271,25 @@
   "hatalar": []
  },
  "2026-12-14": {
-  "yeni": [],
-  "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
-  "toplam": 231,
+  "yeni": [
+   "**Duyuru** — [2232-A Uluslararası Lider Araştırmacılar Programı ve 2232-B Uluslararası Genç Araştırmacılar Programı 2026 Yılı Çağrıları Açıldı](https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi) (son tarih: 2027-02-22)"
+  ],
+  "degisen": [
+   "**UIDB** — [Marlen 2026 Yılı Tek Aşamalı Çağrısı](https://ufukavrupa.org.tr/sites/default/files/2026-04/MaRLEN_2026_Cagrisi_Tek%20a%C5%9Famal%C4%B1_S%C3%BCre%C3%A7%20Dok%C3%BCman%C4%B1.pdf): 2026-12-14 23:59 → 2026-12-15 23:59"
+  ],
+  "calisma": 2,
+  "saat": "12:00",
+  "toplam": 232,
   "kaynaklar": {
    "ardeb": 12,
    "bideb": 6,
    "bt": 7,
-   "duyuru": 11,
+   "duyuru": 12,
    "erasmus": 36,
    "eu": 136,
    "uidb": 23
   },
   "kontrol": 0,
-  "hatalar": [
-   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
-  ]
+  "hatalar": []
  }
 }
