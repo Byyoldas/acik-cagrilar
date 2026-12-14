@@ -4,12 +4,15 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 14.12.2026
 
-- Son çalışma: **12:00** (İstanbul) · o gün 2 çalışma
-- Açık çağrı: **232** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 12 · Erasmus+ 36 · Ufuk Avrupa 136 · UIDB 23
+- Son çalışma: **23:51** (İstanbul) · o gün 3 çalışma
+- Açık çağrı: **229** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 36 · Ufuk Avrupa 134 · UIDB 23
 - Yeni çağrılar: 
   - **Duyuru** — [2232-A Uluslararası Lider Araştırmacılar Programı ve 2232-B Uluslararası Genç Araştırmacılar Programı 2026 Yılı Çağrıları Açıldı](https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi) (son tarih: 2027-02-22)
+  - **Duyuru** — [ERA4Health Ortaklığı 2027 Yılı NanoDiagNCD Çağrısı Açıldı](https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi) (son tarih: 2027-01-19)
 - Son tarihi değişenler: 
   - **UIDB** — [Marlen 2026 Yılı Tek Aşamalı Çağrısı](https://ufukavrupa.org.tr/sites/default/files/2026-04/MaRLEN_2026_Cagrisi_Tek%20a%C5%9Famal%C4%B1_S%C3%BCre%C3%A7%20Dok%C3%BCman%C4%B1.pdf): 2026-12-14 23:59 → 2026-12-15 23:59
+  - **Bilim ve Toplum** — [20. DOĞA EĞİTİMİ VE BİLİM OKULLARI](https://tubitak.gov.tr/tr/destekler/bilim-ve-toplum/ulusal-destek-programlari/icerik-4004-doga-egitimi-ve-bilim-okullari): 2026-12-14 17:30 → 2026-12-21 17:30
+  - **Bilim ve Toplum** — [14. YENİLİKÇİ EĞİTİM UYGULAMALARI DESTEKLEME PROGRAMI](https://www.tubitak.gov.tr/tr/destekler/bilim-ve-toplum/ulusal-destek-programlari/icerik-4005-yenilikci-egitim-uygulamalari): 2026-12-14 17:30 → 2026-12-21 17:30
 - Uyarılar: yok
 
 ## 13.12.2026
