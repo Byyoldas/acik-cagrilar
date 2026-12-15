@@ -2,6 +2,27 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 15.12.2026
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **240** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 36 · Ufuk Avrupa 146 · UIDB 22
+- Yeni çağrılar: 
+  - **Ufuk Avrupa** — [Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Noise reduction breakthroughs for new ultraefficient aircraft](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D5-09) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-14) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Enhanced electric operation and battery durability (ZEWT Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-03) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Autonomous vessels in short sea shipping and inland waterways](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-05) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Prospective evaluation of nuclear power potential for shipping (ZEWT Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-15) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Demonstration of zero emission coaches and buses in long distance operations (2ZERO Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17) (son tarih: 2027-04-14)
+  - **Ufuk Avrupa** — [Assessing the effect of airport operations on air quality and noise in nearby communities](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-20) (son tarih: 2027-04-14)
+- Son tarihi değişenler: yok
+- Uyarılar: yok
+
 ## 14.12.2026
 
 - Son çalışma: **23:51** (İstanbul) · o gün 3 çalışma
