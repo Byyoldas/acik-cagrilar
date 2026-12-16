@@ -2,6 +2,19 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 16.12.2026
+
+- Son çalışma: **03:21** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **242** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 38 · Ufuk Avrupa 147 · UIDB 21
+- Yeni çağrılar: 
+  - **Duyuru** — [2232-A Uluslararası Lider Araştırmacılar Programı ve 2232-B Uluslararası Genç Araştırmacılar Programı 2026 Yılı Çağrıları Açıldı](https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi) (son tarih: 2027-02-22)
+  - **Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)
+  - **Ufuk Avrupa** — [MSCA Staff Exchanges 2027](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-SE-01-01) (son tarih: 2027-04-13)
+  - **Erasmus+** — [European Higher Education Area (EHEA)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA) (son tarih: 2027-07-15)
+  - **Erasmus+** — [National Academic Recognition Information Centres (NARIC)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC) (son tarih: 2027-07-15)
+- Son tarihi değişenler: yok
+- Uyarılar: yok
+
 ## 15.12.2026
 
 - Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
