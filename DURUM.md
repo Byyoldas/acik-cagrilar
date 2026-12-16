@@ -4,7 +4,7 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 16.12.2026
 
-- Son çalışma: **03:21** (İstanbul) · o gün 1 çalışma
+- Son çalışma: **07:17** (İstanbul) · o gün 2 çalışma
 - Açık çağrı: **242** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 11 · Erasmus+ 38 · Ufuk Avrupa 147 · UIDB 21
 - Yeni çağrılar: 
   - **Duyuru** — [2232-A Uluslararası Lider Araştırmacılar Programı ve 2232-B Uluslararası Genç Araştırmacılar Programı 2026 Yılı Çağrıları Açıldı](https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi) (son tarih: 2027-02-22)
