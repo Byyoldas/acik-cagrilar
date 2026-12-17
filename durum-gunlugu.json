@@ -1354,5 +1354,29 @@
   },
   "kontrol": 0,
   "hatalar": []
+ },
+ "2026-12-17": {
+  "yeni": [
+   "**Ufuk Avrupa** — [European Partnership on Innovative SMEs](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15342) (son tarih: 2027-03-04 16:00)",
+   "**Erasmus+** — [ERASMUS-SPORT-2027-CB - Capacity Building in the Field of Sport](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-CB) (son tarih: 2027-03-09)",
+   "**Erasmus+** — [Cooperation Partnerships](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP) (son tarih: 2027-03-09)",
+   "**Erasmus+** — [Small-scale Partnerships](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP) (son tarih: 2027-03-09)",
+   "**Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)"
+  ],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 248,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 6,
+   "bt": 7,
+   "duyuru": 9,
+   "erasmus": 44,
+   "eu": 148,
+   "uidb": 22
+  },
+  "kontrol": 0,
+  "hatalar": []
  }
 }
