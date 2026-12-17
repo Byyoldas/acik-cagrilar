@@ -4,14 +4,15 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 17.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **248** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 9 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 22
+- Son çalışma: **13:57** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **249** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 9 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 23
 - Yeni çağrılar: 
   - **Ufuk Avrupa** — [European Partnership on Innovative SMEs](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15342) (son tarih: 2027-03-04 16:00)
   - **Erasmus+** — [ERASMUS-SPORT-2027-CB - Capacity Building in the Field of Sport](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-CB) (son tarih: 2027-03-09)
   - **Erasmus+** — [Cooperation Partnerships](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP) (son tarih: 2027-03-09)
   - **Erasmus+** — [Small-scale Partnerships](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP) (son tarih: 2027-03-09)
   - **Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)
+  - **UIDB** — [LUKE - Linking Ukraine to the European Research Area (2026 2. Aşama)](https://tubitak.gov.tr/sites/default/files/2026-02/LUKE_Surec_Dokumani_LUKE.pdf) (son tarih: 2027-01-11 17:30)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 
