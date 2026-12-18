@@ -4,9 +4,10 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 18.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **249** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 9 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 23
-- Yeni çağrılar: yok
+- Son çalışma: **13:32** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **249** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 9 · Erasmus+ 44 · Ufuk Avrupa 147 · UIDB 24
+- Yeni çağrılar: 
+  - **UIDB** — [PRIMA 2026 Yılı Çağrısı 2. Aşama Ulusal Başvurusu](https://tubitak.gov.tr/sites/default/files/2026-03/PRIMA_2026_Ulusal_Basvuru_Kurallari.pdf) (son tarih: 2027-01-07 17:30)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 

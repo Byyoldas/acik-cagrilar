@@ -1381,10 +1381,12 @@
   "hatalar": []
  },
  "2026-12-18": {
-  "yeni": [],
+  "yeni": [
+   "**UIDB** — [PRIMA 2026 Yılı Çağrısı 2. Aşama Ulusal Başvurusu](https://tubitak.gov.tr/sites/default/files/2026-03/PRIMA_2026_Ulusal_Basvuru_Kurallari.pdf) (son tarih: 2027-01-07 17:30)"
+  ],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
+  "calisma": 2,
+  "saat": "13:32",
   "toplam": 249,
   "kaynaklar": {
    "ardeb": 12,
@@ -1392,8 +1394,8 @@
    "bt": 7,
    "duyuru": 9,
    "erasmus": 44,
-   "eu": 148,
-   "uidb": 23
+   "eu": 147,
+   "uidb": 24
   },
   "kontrol": 0,
   "hatalar": []
