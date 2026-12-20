@@ -1423,18 +1423,20 @@
   "hatalar": []
  },
  "2026-12-20": {
-  "yeni": [],
+  "yeni": [
+   "**Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)"
+  ],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
-  "toplam": 248,
+  "calisma": 2,
+  "saat": "13:07",
+  "toplam": 249,
   "kaynaklar": {
    "ardeb": 12,
    "bideb": 6,
    "bt": 7,
    "duyuru": 9,
    "erasmus": 44,
-   "eu": 147,
+   "eu": 148,
    "uidb": 23
   },
   "kontrol": 0,
