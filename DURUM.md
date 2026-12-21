@@ -4,9 +4,12 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 21.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **248** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 9 · Erasmus+ 44 · Ufuk Avrupa 147 · UIDB 23
-- Yeni çağrılar: yok
+- Son çalışma: **14:48** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **251** — ARDEB 12 · BİDEB 6 · Bilim ve Toplum 7 · Duyuru 9 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 25
+- Yeni çağrılar: 
+  - **UIDB** — [AGDATA Ortaklığı 2025 Çağrısı 2. Aşama](https://tubitak.gov.tr/sites/default/files/2025-11/AGDATA_Ortakligi_2025_Cagrisi_Ar-Ge_ve_Yenilik_Projeleri_Ulusal_Basvuru_Kurallari_web.pdf) (son tarih: 2026-12-23 23:59)
+  - **UIDB** — [CONCERT Japan 2026 Çağrısı (2. Aşama)](https://tubitak.gov.tr/sites/default/files/2026-05/Concert_Japan_2026_Uluslararasi_Cagri_Metni.pdf) (son tarih: 2027-01-15 23:59)
+  - **Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)
 - Son tarihi değişenler: yok
 - Uyarılar: yok
 
