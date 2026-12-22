@@ -2,6 +2,16 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 22.12.2026
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **247** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 147 · UIDB 24
+- Yeni çağrılar: 
+  - **Duyuru** — [EUREKA – CELTIC-NEXT 2027 Bahar Çağrısı Açıldı](https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi) (son tarih: 2027-01-25)
+  - **Duyuru** — [IRA-SME 39. Çağrısı Başvuruya Açıldı](https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi) (son tarih: 2027-03-31)
+- Son tarihi değişenler: yok
+- Uyarılar: yok
+
 ## 21.12.2026
 
 - Son çalışma: **14:48** (İstanbul) · o gün 2 çalışma
