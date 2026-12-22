@@ -1467,22 +1467,27 @@
  "2026-12-22": {
   "yeni": [
    "**Duyuru** — [EUREKA – CELTIC-NEXT 2027 Bahar Çağrısı Açıldı](https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi) (son tarih: 2027-01-25)",
-   "**Duyuru** — [IRA-SME 39. Çağrısı Başvuruya Açıldı](https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi) (son tarih: 2027-03-31)"
+   "**Duyuru** — [IRA-SME 39. Çağrısı Başvuruya Açıldı](https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi) (son tarih: 2027-03-31)",
+   "**UIDB** — [FutureFoodS Ortaklığı 2025 Çağrısı 2. Aşama](https://ufukavrupa.org.tr/tr/ortakliklar/futurefoods-gelecegin-surdurulebilir-gida-sistemleri-icin-avrupa-ortakligi) (son tarih: 2027-01-06 23:59)",
+   "**Ufuk Avrupa** — [Financial Support under the EIC Booster Grant Scheme](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/10304) (son tarih: 2027-01-11 19:00)",
+   "**Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)"
   ],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
-  "toplam": 247,
+  "calisma": 2,
+  "saat": "14:35",
+  "toplam": 250,
   "kaynaklar": {
    "ardeb": 12,
    "bideb": 5,
    "bt": 5,
    "duyuru": 10,
    "erasmus": 44,
-   "eu": 147,
-   "uidb": 24
+   "eu": 149,
+   "uidb": 25
   },
   "kontrol": 0,
-  "hatalar": []
+  "hatalar": [
+   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
+  ]
  }
 }

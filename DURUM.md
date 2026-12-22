@@ -4,13 +4,17 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 22.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **247** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 147 · UIDB 24
+- Son çalışma: **14:35** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **250** — ARDEB 12 · BİDEB 5 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 149 · UIDB 25
 - Yeni çağrılar: 
   - **Duyuru** — [EUREKA – CELTIC-NEXT 2027 Bahar Çağrısı Açıldı](https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi) (son tarih: 2027-01-25)
   - **Duyuru** — [IRA-SME 39. Çağrısı Başvuruya Açıldı](https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi) (son tarih: 2027-03-31)
+  - **UIDB** — [FutureFoodS Ortaklığı 2025 Çağrısı 2. Aşama](https://ufukavrupa.org.tr/tr/ortakliklar/futurefoods-gelecegin-surdurulebilir-gida-sistemleri-icin-avrupa-ortakligi) (son tarih: 2027-01-06 23:59)
+  - **Ufuk Avrupa** — [Financial Support under the EIC Booster Grant Scheme](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/10304) (son tarih: 2027-01-11 19:00)
+  - **Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)
 - Son tarihi değişenler: yok
-- Uyarılar: yok
+- Uyarılar: 
+  - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)
 
 ## 21.12.2026
 
