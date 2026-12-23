@@ -1489,5 +1489,25 @@
   "hatalar": [
    "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
   ]
+ },
+ "2026-12-23": {
+  "yeni": [],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 248,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 4,
+   "bt": 5,
+   "duyuru": 10,
+   "erasmus": 44,
+   "eu": 148,
+   "uidb": 25
+  },
+  "kontrol": 0,
+  "hatalar": [
+   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
+  ]
  }
 }
