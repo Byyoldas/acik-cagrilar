@@ -4,14 +4,16 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 24.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **247** — ARDEB 12 · BİDEB 4 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 24
+- Son çalışma: **14:28** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **249** — ARDEB 12 · BİDEB 4 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 26
 - Yeni çağrılar: 
   - **UIDB** — [Chips JU 2025-2 ÇAĞRISI 2. AŞAMA](https://tubitak.gov.tr/sites/default/files/2025-04/Detaylar-Chips_Ortak_Girisimi_2025-2_Yili_Cagrisi_Surec_Dokumani.pdf) (son tarih: 2026-12-30 23:59)
+  - **UIDB** — [AGDATA Ortaklığı 2025 Çağrısı 2. Aşama](https://tubitak.gov.tr/sites/default/files/2025-11/AGDATA_Ortakligi_2025_Cagrisi_Ar-Ge_ve_Yenilik_Projeleri_Ulusal_Basvuru_Kurallari_web.pdf) (son tarih: 2026-12-24 23:59)
+  - **UIDB** — [EUPAHW 2026 Yılı Çağrısı (2. Aşama)](https://tubitak.gov.tr/sites/default/files/2026-02/avrupa_hayvan_sagligi_ve_refahi_eupahw_2026_cagrisi.pdf) (son tarih: 2027-01-23 23:59)
+  - **Ufuk Avrupa** — [Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-05) (son tarih: 2027-03-11)
 - Son tarihi değişenler: yok
 - Uyarılar: 
   - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)
-  - eu: HTTP Error 504: Gateway Timeout -> önceki başarılı sonuç kullanıldı (192 kayıt)
 
 ## 23.12.2026
 

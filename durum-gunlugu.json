@@ -1512,12 +1512,15 @@
  },
  "2026-12-24": {
   "yeni": [
-   "**UIDB** — [Chips JU 2025-2 ÇAĞRISI 2. AŞAMA](https://tubitak.gov.tr/sites/default/files/2025-04/Detaylar-Chips_Ortak_Girisimi_2025-2_Yili_Cagrisi_Surec_Dokumani.pdf) (son tarih: 2026-12-30 23:59)"
+   "**UIDB** — [Chips JU 2025-2 ÇAĞRISI 2. AŞAMA](https://tubitak.gov.tr/sites/default/files/2025-04/Detaylar-Chips_Ortak_Girisimi_2025-2_Yili_Cagrisi_Surec_Dokumani.pdf) (son tarih: 2026-12-30 23:59)",
+   "**UIDB** — [AGDATA Ortaklığı 2025 Çağrısı 2. Aşama](https://tubitak.gov.tr/sites/default/files/2025-11/AGDATA_Ortakligi_2025_Cagrisi_Ar-Ge_ve_Yenilik_Projeleri_Ulusal_Basvuru_Kurallari_web.pdf) (son tarih: 2026-12-24 23:59)",
+   "**UIDB** — [EUPAHW 2026 Yılı Çağrısı (2. Aşama)](https://tubitak.gov.tr/sites/default/files/2026-02/avrupa_hayvan_sagligi_ve_refahi_eupahw_2026_cagrisi.pdf) (son tarih: 2027-01-23 23:59)",
+   "**Ufuk Avrupa** — [Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-05) (son tarih: 2027-03-11)"
   ],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
-  "toplam": 247,
+  "calisma": 2,
+  "saat": "14:28",
+  "toplam": 249,
   "kaynaklar": {
    "ardeb": 12,
    "bideb": 4,
@@ -1525,12 +1528,11 @@
    "duyuru": 10,
    "erasmus": 44,
    "eu": 148,
-   "uidb": 24
+   "uidb": 26
   },
   "kontrol": 0,
   "hatalar": [
-   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)",
-   "eu: HTTP Error 504: Gateway Timeout -> önceki başarılı sonuç kullanıldı (192 kayıt)"
+   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
   ]
  }
 }
