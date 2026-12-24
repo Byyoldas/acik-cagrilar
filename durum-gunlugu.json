@@ -1509,5 +1509,28 @@
   "hatalar": [
    "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
   ]
+ },
+ "2026-12-24": {
+  "yeni": [
+   "**UIDB** — [Chips JU 2025-2 ÇAĞRISI 2. AŞAMA](https://tubitak.gov.tr/sites/default/files/2025-04/Detaylar-Chips_Ortak_Girisimi_2025-2_Yili_Cagrisi_Surec_Dokumani.pdf) (son tarih: 2026-12-30 23:59)"
+  ],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 247,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 4,
+   "bt": 5,
+   "duyuru": 10,
+   "erasmus": 44,
+   "eu": 148,
+   "uidb": 24
+  },
+  "kontrol": 0,
+  "hatalar": [
+   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)",
+   "eu: HTTP Error 504: Gateway Timeout -> önceki başarılı sonuç kullanıldı (192 kayıt)"
+  ]
  }
 }
