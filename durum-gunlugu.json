@@ -1534,5 +1534,27 @@
   "hatalar": [
    "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
   ]
+ },
+ "2026-12-25": {
+  "yeni": [
+   "**Duyuru** — [1007 Programı Görünmezlik Yeteneği (GÖLGE) Projesi Çağrısı Açıldı](https://tubitak.gov.tr/tr/duyuru/1007-programi-gorunmezlik-yetenegi-golge-projesi-cagrisi-acildi) (son tarih: 2027-03-01 17:00)"
+  ],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 248,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 4,
+   "bt": 5,
+   "duyuru": 10,
+   "erasmus": 44,
+   "eu": 148,
+   "uidb": 25
+  },
+  "kontrol": 0,
+  "hatalar": [
+   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
+  ]
  }
 }

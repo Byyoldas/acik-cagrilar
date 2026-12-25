@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-24T14:28+03:00",
+ "zaman": "2026-12-25T07:17+03:00",
  "hatalar": [
   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
  ],
@@ -11,6 +11,6 @@
   "duyuru": 10,
   "erasmus": 44,
   "eu": 148,
-  "uidb": 26
+  "uidb": 25
  }
 }
