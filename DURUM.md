@@ -4,13 +4,14 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 25.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Son çalışma: **14:31** (İstanbul) · o gün 2 çalışma
 - Açık çağrı: **248** — ARDEB 12 · BİDEB 4 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 25
 - Yeni çağrılar: 
   - **Duyuru** — [1007 Programı Görünmezlik Yeteneği (GÖLGE) Projesi Çağrısı Açıldı](https://tubitak.gov.tr/tr/duyuru/1007-programi-gorunmezlik-yetenegi-golge-projesi-cagrisi-acildi) (son tarih: 2027-03-01 17:00)
 - Son tarihi değişenler: yok
 - Uyarılar: 
   - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)
+  - eu: The read operation timed out -> önceki başarılı sonuç kullanıldı (192 kayıt)
 
 ## 24.12.2026
 

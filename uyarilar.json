@@ -1,7 +1,8 @@
 {
- "zaman": "2026-12-25T07:17+03:00",
+ "zaman": "2026-12-25T14:31+03:00",
  "hatalar": [
-  "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
+  "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)",
+  "eu: The read operation timed out -> önceki başarılı sonuç kullanıldı (192 kayıt)"
  ],
  "kontrol_gerekli": [],
  "kaynak_sayilari": {
