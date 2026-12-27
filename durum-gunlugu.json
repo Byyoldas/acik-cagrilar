@@ -1582,8 +1582,8 @@
  "2026-12-27": {
   "yeni": [],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
+  "calisma": 2,
+  "saat": "14:09",
   "toplam": 248,
   "kaynaklar": {
    "ardeb": 12,
@@ -1596,7 +1596,6 @@
   },
   "kontrol": 0,
   "hatalar": [
-   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)",
    "eu: HTTP Error 504: Gateway Timeout -> önceki başarılı sonuç kullanıldı (192 kayıt)"
   ]
  }
