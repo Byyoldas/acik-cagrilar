@@ -1,7 +1,7 @@
 {
- "zaman": "2026-12-27T14:09+03:00",
+ "zaman": "2026-12-28T07:17+03:00",
  "hatalar": [
-  "eu: HTTP Error 504: Gateway Timeout -> önceki başarılı sonuç kullanıldı (192 kayıt)"
+  "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
  ],
  "kontrol_gerekli": [],
  "kaynak_sayilari": {
@@ -10,7 +10,7 @@
   "bt": 5,
   "duyuru": 10,
   "erasmus": 44,
-  "eu": 148,
+  "eu": 149,
   "uidb": 25
  }
 }
