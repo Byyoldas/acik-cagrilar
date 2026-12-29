@@ -4,9 +4,10 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 29.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **248** — ARDEB 12 · BİDEB 4 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 25
-- Yeni çağrılar: yok
+- Son çalışma: **15:31** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **249** — ARDEB 12 · BİDEB 4 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 149 · UIDB 25
+- Yeni çağrılar: 
+  - **Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)
 - Son tarihi değişenler: yok
 - Uyarılar: 
   - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)
