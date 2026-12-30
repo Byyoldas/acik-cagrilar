@@ -4,9 +4,10 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 30.12.2026
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **249** — ARDEB 12 · BİDEB 4 · Bilim ve Toplum 5 · Duyuru 10 · Erasmus+ 44 · Ufuk Avrupa 149 · UIDB 25
-- Yeni çağrılar: yok
+- Son çalışma: **14:52** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **250** — ARDEB 12 · BİDEB 4 · Bilim ve Toplum 5 · Duyuru 11 · Erasmus+ 44 · Ufuk Avrupa 149 · UIDB 25
+- Yeni çağrılar: 
+  - **Duyuru** — [1709-EUREKA-EUROSTARS 2027 Yılı 1. Çağrısı Açıldı](https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi) (son tarih: 2027-03-04)
 - Son tarihi değişenler: yok
 - Uyarılar: 
   - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)

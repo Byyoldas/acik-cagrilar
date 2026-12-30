@@ -1644,16 +1644,18 @@
   ]
  },
  "2026-12-30": {
-  "yeni": [],
+  "yeni": [
+   "**Duyuru** — [1709-EUREKA-EUROSTARS 2027 Yılı 1. Çağrısı Açıldı](https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi) (son tarih: 2027-03-04)"
+  ],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
-  "toplam": 249,
+  "calisma": 2,
+  "saat": "14:52",
+  "toplam": 250,
   "kaynaklar": {
    "ardeb": 12,
    "bideb": 4,
    "bt": 5,
-   "duyuru": 10,
+   "duyuru": 11,
    "erasmus": 44,
    "eu": 149,
    "uidb": 25
