@@ -2,6 +2,15 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 31.12.2026
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **248** — ARDEB 12 · BİDEB 4 · Bilim ve Toplum 5 · Duyuru 11 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 24
+- Yeni çağrılar: yok
+- Son tarihi değişenler: yok
+- Uyarılar: 
+  - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)
+
 ## 30.12.2026
 
 - Son çalışma: **14:52** (İstanbul) · o gün 2 çalışma
