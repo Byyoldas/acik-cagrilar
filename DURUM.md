@@ -2,6 +2,19 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 01.01.2027
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **245** — ARDEB 12 · BİDEB 2 · Bilim ve Toplum 5 · Duyuru 11 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 23
+- Yeni çağrılar: yok
+- Son tarihi değişenler: yok
+- Uyarılar: 
+  - ardeb: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (12 kayıt)
+  - uidb: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (24 kayıt)
+  - bt: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (5 kayıt)
+  - bideb: HTTP Error 410: Gone -> önceki başarılı sonuç kullanıldı (4 kayıt)
+  - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)
+
 ## 31.12.2026
 
 - Son çalışma: **15:18** (İstanbul) · o gün 2 çalışma
