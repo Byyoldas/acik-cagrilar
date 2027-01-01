@@ -4,15 +4,13 @@ Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı 
 
 ## 01.01.2027
 
-- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
-- Açık çağrı: **245** — ARDEB 12 · BİDEB 2 · Bilim ve Toplum 5 · Duyuru 11 · Erasmus+ 44 · Ufuk Avrupa 148 · UIDB 23
-- Yeni çağrılar: yok
+- Son çalışma: **15:48** (İstanbul) · o gün 2 çalışma
+- Açık çağrı: **245** — ARDEB 12 · BİDEB 2 · Bilim ve Toplum 5 · Duyuru 11 · Erasmus+ 44 · Ufuk Avrupa 147 · UIDB 24
+- Yeni çağrılar: 
+  - **UIDB** — [Chips JU 2025-2 ÇAĞRISI 2. AŞAMA](https://tubitak.gov.tr/sites/default/files/2025-04/Detaylar-Chips_Ortak_Girisimi_2025-2_Yili_Cagrisi_Surec_Dokumani.pdf) (son tarih: 2027-01-05 23:59)
 - Son tarihi değişenler: yok
+- Elle kontrol bekleyen duyuru adayı: 1
 - Uyarılar: 
-  - ardeb: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (12 kayıt)
-  - uidb: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (24 kayıt)
-  - bt: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (5 kayıt)
-  - bideb: HTTP Error 410: Gone -> önceki başarılı sonuç kullanıldı (4 kayıt)
   - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)
 
 ## 31.12.2026

@@ -1688,10 +1688,12 @@
   ]
  },
  "2027-01-01": {
-  "yeni": [],
+  "yeni": [
+   "**UIDB** — [Chips JU 2025-2 ÇAĞRISI 2. AŞAMA](https://tubitak.gov.tr/sites/default/files/2025-04/Detaylar-Chips_Ortak_Girisimi_2025-2_Yili_Cagrisi_Surec_Dokumani.pdf) (son tarih: 2027-01-05 23:59)"
+  ],
   "degisen": [],
-  "calisma": 1,
-  "saat": "07:17",
+  "calisma": 2,
+  "saat": "15:48",
   "toplam": 245,
   "kaynaklar": {
    "ardeb": 12,
@@ -1699,15 +1701,11 @@
    "bt": 5,
    "duyuru": 11,
    "erasmus": 44,
-   "eu": 148,
-   "uidb": 23
+   "eu": 147,
+   "uidb": 24
   },
-  "kontrol": 0,
+  "kontrol": 1,
   "hatalar": [
-   "ardeb: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (12 kayıt)",
-   "uidb: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (24 kayıt)",
-   "bt: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (5 kayıt)",
-   "bideb: HTTP Error 410: Gone -> önceki başarılı sonuç kullanıldı (4 kayıt)",
    "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
   ]
  }

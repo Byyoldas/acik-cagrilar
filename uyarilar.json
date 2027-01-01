@@ -1,20 +1,23 @@
 {
- "zaman": "2027-01-01T07:17+03:00",
+ "zaman": "2027-01-01T15:48+03:00",
  "hatalar": [
-  "ardeb: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (12 kayıt)",
-  "uidb: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (24 kayıt)",
-  "bt: kaynak boş döndü -> önceki başarılı sonuç kullanıldı (5 kayıt)",
-  "bideb: HTTP Error 410: Gone -> önceki başarılı sonuç kullanıldı (4 kayıt)",
   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
  ],
- "kontrol_gerekli": [],
+ "kontrol_gerekli": [
+  {
+   "title": "2247-C Stajyer Araştırmacı Burs Programı (STAR) 2026 Yılı 2. Dönem STAR Lisans ve STAR Öğretmen Çağrıları Açıldı",
+   "url": "https://tubitak.gov.tr/tr/duyuru/2247-c-stajyer-arastirmaci-burs-programi-star-2026-yili-2-donem-star-lisans-ve-star-ogretmen-cagrilari-acildi",
+   "date": "2026-11-02",
+   "neden": "son başvuru tarihi metinden çıkarılamadı"
+  }
+ ],
  "kaynak_sayilari": {
   "ardeb": 12,
   "bideb": 2,
   "bt": 5,
   "duyuru": 11,
   "erasmus": 44,
-  "eu": 148,
-  "uidb": 23
+  "eu": 147,
+  "uidb": 24
  }
 }
