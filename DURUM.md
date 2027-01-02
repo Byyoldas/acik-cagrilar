@@ -2,6 +2,17 @@
 
 Bu dosya her çalışmada otomatik güncellenir (en yeni gün en üstte). Aynı güne ait birden fazla çalışma tek kayıtta birleşir.
 
+## 02.01.2027
+
+- Son çalışma: **07:17** (İstanbul) · o gün 1 çalışma
+- Açık çağrı: **245** — ARDEB 12 · BİDEB 2 · Bilim ve Toplum 5 · Duyuru 11 · Erasmus+ 44 · Ufuk Avrupa 147 · UIDB 24
+- Yeni çağrılar: 
+  - **Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)
+- Son tarihi değişenler: yok
+- Elle kontrol bekleyen duyuru adayı: 1
+- Uyarılar: 
+  - istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)
+
 ## 01.01.2027
 
 - Son çalışma: **15:48** (İstanbul) · o gün 2 çalışma

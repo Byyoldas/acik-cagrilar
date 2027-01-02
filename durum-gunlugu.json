@@ -1708,5 +1708,27 @@
   "hatalar": [
    "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
   ]
+ },
+ "2027-01-02": {
+  "yeni": [
+   "**Ufuk Avrupa** — [Pillar III: Science comes to town 2029](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-WIDERA-2027-05-ERA-03) (son tarih: 2027-03-11)"
+  ],
+  "degisen": [],
+  "calisma": 1,
+  "saat": "07:17",
+  "toplam": 245,
+  "kaynaklar": {
+   "ardeb": 12,
+   "bideb": 2,
+   "bt": 5,
+   "duyuru": 11,
+   "erasmus": 44,
+   "eu": 147,
+   "uidb": 24
+  },
+  "kontrol": 1,
+  "hatalar": [
+   "istka: <urlopen error timed out> -> önceki başarılı sonuç kullanıldı (0 kayıt)"
+  ]
  }
 }
